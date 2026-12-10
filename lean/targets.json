@@ -24,6 +24,30 @@
           "value": "Betti 度数的分解纤维有多个连通分支，因此最小表示需要在这些度数引入关系。引理 3.13 后留下的正是次级情形中这两个边界度数的判定。"
         }
       },
+      "review": {
+        "boundary_cases": "Least multipliers are positive and unused distinguished diagonal entries are zero. The thresholds are exact positive integer quotients. Equality and inequality are both covered across the full fixed-degree graph.",
+        "correspondence": {
+          "conclusion": "The registered target takes both indices over all ordered secondary data. It proves the pointwise gcd iff, exactly two stated components at equality and full connectedness otherwise. Least-data existence is asserted for every valid numerical generating tuple.",
+          "correspondence": "The frozen manuscript and Target match the paper’s membership scope and explicitly present the stronger classification. The fixed-fiber reading follows Theorem 3.1 and the paper’s subsequent use of R-classes. Pinned Reg records the ambient-chain distinction.",
+          "definitions": "Source equations (1)–(2) and (5)–(6) specify the full fibers, supports and least coefficients. The zeroth distinguished row supplies the boundary notation.",
+          "hypotheses": "The generators are positive, minimal and of gcd one. Secondary excludes two critical equalities with a common distinguished index. The standing order fixes the two distinct paired critical fibers.",
+          "reviewer": "site-review-oOpDW2yxwRhxdA38scUdOYwqd7eeBc1U2XiLusZKOPw",
+          "scope": "The source leaves both membership questions open in this version. Least-data existence and complete graph classification belong to the registered expansion, proved by the fixed TrureTuring theorem.",
+          "source_statement": "Chomicz, arXiv:2609.04000v1, §3.2, p. 18, immediately after Lemma 3.13, asks whether b22 d2 and b33 d3 are Betti elements in the ordered secondary case."
+        },
+        "dependencies": "Primary evidence is the fixed arXiv v1 paper, frozen README and Target, and the fixed TrureTuring module and Reg mirror. The target uses Mathlib’s additive closure, natural gcd, leastness and simple graph connectivity.",
+        "domains": "Natural numbers give the weights, degrees and four coordinates. Generator labels range over Fin 4 and the two boundary slots are indices 2 and 3 in the source order.",
+        "evidence": {
+          "audit_sha256": "f065d5a32570dab150d3794284cbbff194d6180f537d6122197b7f76d6d64bef",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f4c40b2c2b037859c7a1e86e6d3e61310201174c23cce88ad11d5d632373b8b5"
+        },
+        "nonvacuity": "Chomicz’s Example 2.9 and the pinned Reg source_domain_nonempty exhibit the ordered secondary tuple (145, 203, 74, 111). A boundary degree has its pure i factorization and a distinguished-positive witness.",
+        "preparer": "site-publication-ece5858fa6c92ba0c1c61396737bb8ac7a997cc5",
+        "reviewer": "site-review-oOpDW2yxwRhxdA38scUdOYwqd7eeBc1U2XiLusZKOPw",
+        "source_sha256": "ca1d51bedb987b2e5dac649abf85bbd5865594d3104dc68a30472745d57c5df5",
+        "target_digest": "09769784a9c84f4b2cdc7fd9cd11f52fdd63c3aa5d26be91f3eac87b694aff94"
+      },
       "source": {
         "authors": [
           "Kazimierz Chomicz"
@@ -34,7 +58,7 @@
         "revision": "ece5858fa6c92ba0c1c61396737bb8ac7a997cc5",
         "sha256": "ca1d51bedb987b2e5dac649abf85bbd5865594d3104dc68a30472745d57c5df5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "09769784a9c84f4b2cdc7fd9cd11f52fdd63c3aa5d26be91f3eac87b694aff94"
     }
   }
