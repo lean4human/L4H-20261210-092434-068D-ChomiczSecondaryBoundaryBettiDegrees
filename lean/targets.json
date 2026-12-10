@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-092434-068D-ChomiczSecondaryBoundaryBettiDegrees",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $S=\\langle d_0,d_1,d_2,d_3\\rangle$ be an ordered secondary numerical semigroup of embedding dimension four. With the notation of the paper, determine for each $i\\in\\{2,3\\}$ whether the boundary degree $n_i=b_{0,ii}d_i$ belongs to $\\operatorname{Betti}(S)$.\n\nThe registered Lean target asks for an exact classification. It includes existence of the least coefficient data for every positive, minimally generating four-tuple of gcd one. For every such tuple with ordered secondary data and each $i\\in\\{2,3\\}$, set $p=\\gcd(d_0,d_1)$ and $r_i=p/\\gcd(p,d_i)$. The target is\n$$\nn_i\\in\\operatorname{Betti}(S)\\quad\\Longleftrightarrow\\quad b_{0,ii}=r_i.\n$$\nWhen equality holds, the entire factorization graph at $n_i$ has exactly two nonempty connected components. One consists of all factorizations supported on $\\{0,1\\}$ and the other of all factorizations supported on $\\{2,3\\}$. When $b_{0,ii}\\ne r_i$, the graph is connected.",
+          "title": "Chomicz’s question on secondary boundary Betti degrees",
+          "value": "Betti degrees are the degrees at which disconnected factorization classes require relations in a minimal presentation. The two boundary degrees are the ones explicitly left unresolved in the secondary case after Lemma 3.13."
+        },
+        "zh": {
+          "statement": "设 $S=\\langle d_0,d_1,d_2,d_3\\rangle$ 是嵌入维数为四的有序次级数值半群。沿用原文记号，分别判定 $i\\in\\{2,3\\}$ 时边界度数 $n_i=b_{0,ii}d_i$ 是否属于 $\\operatorname{Betti}(S)$。\n\n登记的 Lean 目标要求给出精确分类，包括证明每个最大公因数为 $1$ 的正整数最小生成四元组都具有下述最小系数数据。对满足有序次级条件的每组数据及每个 $i\\in\\{2,3\\}$，令 $p=\\gcd(d_0,d_1)$，$r_i=p/\\gcd(p,d_i)$。目标是\n$$\nn_i\\in\\operatorname{Betti}(S)\\quad\\Longleftrightarrow\\quad b_{0,ii}=r_i.\n$$\n等号成立时，$n_i$ 的整个分解图恰有两个非空连通分支，一个由支集包含于 $\\{0,1\\}$ 的所有分解组成，另一个由支集包含于 $\\{2,3\\}$ 的所有分解组成。若 $b_{0,ii}\\ne r_i$，则该图连通。",
+          "title": "Chomicz 关于次级数值半群边界 Betti 度数的问题",
+          "value": "Betti 度数的分解纤维有多个连通分支，因此最小表示需要在这些度数引入关系。引理 3.13 后留下的正是次级情形中这两个边界度数的判定。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Kazimierz Chomicz"
+        ],
+        "locator": "arXiv:2609.04000v1, §3.2, printed and PDF p. 18, the paragraph immediately after Lemma 3.13, “However, we do not know whether …”.",
+        "path": "README.md",
+        "prior_credit": "Chomicz poses the two Betti membership questions in v1. The pointwise gcd criterion and the classification of the whole fiber graph extend that question. The ordinary argument is attributed to TrureTuring issue #28454, producer 07b67e50-10a4-41b3-9622-660f37c654a5 and its research contributor. The TrureTuring formalization at the cited revision proves the complete registered target in SecondaryBoundaryBetti.result.",
+        "revision": "ece5858fa6c92ba0c1c61396737bb8ac7a997cc5",
+        "sha256": "ca1d51bedb987b2e5dac649abf85bbd5865594d3104dc68a30472745d57c5df5"
+      },
+      "state": "preparing",
+      "target_digest": "09769784a9c84f4b2cdc7fd9cd11f52fdd63c3aa5d26be91f3eac87b694aff94"
+    }
+  }
 }
